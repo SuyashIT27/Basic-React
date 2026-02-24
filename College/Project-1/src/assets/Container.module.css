@@ -1,0 +1,10 @@
+.design {
+  border: 1px solid black;
+  border-color: rgb(28, 28, 28);
+  background-color: antiquewhite;
+  width: 450px;
+  height: 600px;
+  align-items: center;
+  text-align: center;
+  margin-left: 30%;
+}

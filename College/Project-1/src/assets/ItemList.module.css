@@ -1,0 +1,15 @@
+.tableDesign {
+  width: 100%;
+  border-collapse: collapse; /* Prevents double borders */
+}
+
+.thDesign,
+.tdDesign {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.thDesign {
+  background-color: #f2f2f2;
+}
